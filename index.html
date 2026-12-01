@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Daniel Musabbir — Student, Debater, Young Leader and Multidisciplinary Thinker.">
+<title>Daniel Musabbir | Personal Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #f8f8f5;
+  --card: #ffffff;
+  --text: #20251f;
+  --muted: #777d73;
+  --accent: #536b58;
+  --border: #e6e8e1;
+}
+.dark {
+  --bg: #151915;
+  --card: #202720;
+  --text: #f3f3ed;
+  --muted: #a5ada3;
+  --accent: #a5c5a9;
+  --border: #353e35;
+}
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--text); font-family:'DM Sans',sans-serif; line-height:1.7; transition:.3s; }
+a { color:inherit; text-decoration:none; }
+.container { width:min(1100px,88%); margin:auto; }
+
+nav { position:sticky; top:0; z-index:100; background:var(--bg); border-bottom:1px solid var(--border); }
+.nav { height:75px; display:flex; align-items:center; justify-content:space-between; }
+.logo { font-family:'Playfair Display',serif; font-size:26px; font-weight:700; }
+.nav-links { display:flex; gap:23px; font-size:13px; color:var(--muted); }
+.nav-links a:hover { color:var(--accent); }
+.theme { background:var(--card); color:var(--text); border:1px solid var(--border); padding:8px 13px; border-radius:20px; cursor:pointer; }
+
+.hero { min-height:680px; display:flex; align-items:center; padding:100px 0; }
+.hero-content { max-width:800px; }
+.eyebrow,.label { color:var(--accent); text-transform:uppercase; letter-spacing:3px; font-size:11px; font-weight:700; }
+.eyebrow { margin-bottom:25px; }
+h1 { font-family:'Playfair Display',serif; font-size:clamp(48px,9vw,90px); line-height:1.12; letter-spacing:-2px; }
+h1 span { color:var(--accent); }
+.hero-text { color:var(--muted); max-width:650px; font-size:17px; margin-top:28px; }
+.buttons { display:flex; gap:14px; flex-wrap:wrap; margin-top:30px; }
+.btn { padding:13px 24px; border-radius:5px; font-size:13px; font-weight:600; transition:.25s; }
+.primary { background:var(--accent); color:white; }
+.secondary { border:1px solid var(--border); }
+.btn:hover { transform:translateY(-3px); }
+
+.section { padding:100px 0; border-top:1px solid var(--border); }
+.heading { font-family:'Playfair Display',serif; font-size:clamp(32px,5vw,48px); margin:12px 0 35px; line-height:1.25; }
+.muted { color:var(--muted); font-size:15px; }
+
+.about-grid { display:grid; grid-template-columns:1.4fr 1fr; gap:65px; }
+.about-description p { margin-bottom:18px; color:var(--muted); }
+.info { background:var(--card); padding:28px; border:1px solid var(--border); border-radius:8px; }
+.info p { font-size:14px; margin-bottom:13px; }
+.info span { color:var(--muted); }
+
+.traits { display:flex; flex-wrap:wrap; gap:10px; margin-top:25px; }
+.trait { border:1px solid var(--border); padding:8px 16px; border-radius:30px; color:var(--accent); font-size:13px; }
+
+.grid { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+.card { background:var(--card); border:1px solid var(--border); padding:30px; border-radius:8px; transition:.3s; }
+.card:hover { transform:translateY(-5px); border-color:var(--accent); }
+.card h3 { font-family:'Playfair Display',serif; font-size:23px; margin-bottom:12px; }
+.card p { color:var(--muted); font-size:14px; }
+.tag { display:inline-block; background:var(--bg); color:var(--accent); padding:5px 11px; border-radius:3px; font-size:11px; margin:15px 5px 0 0; }
+
+.timeline { border-left:1px solid var(--accent); margin-left:8px; padding-left:30px; }
+.timeline-item { position:relative; margin-bottom:40px; }
+.timeline-item::before { content:""; position:absolute; width:11px; height:11px; border-radius:50%; background:var(--accent); left:-36px; top:9px; }
+.timeline-item h3 { font-size:19px; margin-bottom:5px; }
+.timeline-item p { font-size:14px; color:var(--muted); }
+
+.vision { background:var(--card); border:1px solid var(--border); padding:55px; border-radius:10px; }
+.vision blockquote { font-family:'Playfair Display',serif; font-size:clamp(25px,4vw,40px); line-height:1.5; margin-top:20px; }
+
+.contact { text-align:center; padding:65px 20px; }
+.contact p { color:var(--muted); max-width:550px; margin:20px auto; }
+.contact .buttons { justify-content:center; }
+
+footer { border-top:1px solid var(--border); text-align:center; padding:25px; color:var(--muted); font-size:12px; }
+
+@media(max-width:750px) {
+  .nav-links { display:none; }
+  .hero { min-height:570px; }
+  .section { padding:75px 0; }
+  .about-grid,.grid { grid-template-columns:1fr; gap:20px; }
+  .vision { padding:30px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav">
+    <a href="#" class="logo">DM.</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#debate">Debate</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="theme" onclick="toggleTheme()" id="themeBtn">☾ Theme</button>
+  </div>
+</nav>
+
+<header class="container hero">
+  <div class="hero-content">
+    <p class="eyebrow">Student · Debater · Young Leader · Thinker</p>
+    <h1>Hello, I'm<br><span>Daniel Musabbir.</span></h1>
+    <p class="hero-text">
+      An ambitious mind, a curious learner, and a believer in building things that matter.
+      Exploring leadership, critical thinking, creativity, technology, and the possibilities
+      of making a meaningful difference in society.
+    </p>
+    <div class="buttons">
+      <a href="#about" class="btn primary">Explore My Journey ↗</a>
+      <a href="#contact" class="btn secondary">Get In Touch</a>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="about">
+  <div class="container">
+    <p class="label">01 / About Me</p>
+    <h2 class="heading">Beyond the conventional.</h2>
+    <div class="about-grid">
+      <div class="about-description">
+        <p>I am Daniel Musabbir, a Class 11 student at Rajshahi Cantonment Public School and College, Bangladesh.</p>
+        <p>I consider myself an ambitious, creative, curious, outspoken, and analytical individual. My interests extend beyond conventional academics, encompassing debating, leadership, science, economics, technology, and entrepreneurship.</p>
+        <p>I enjoy questioning established ideas, exploring different perspectives, and understanding how individuals and institutions can create meaningful change.</p>
+        <p>I believe that learning should never be confined to a classroom. Every experience, conversation, and challenge presents an opportunity to grow.</p>
+        <div class="traits">
+          <span class="trait">Ambitious</span>
+          <span class="trait">Creative</span>
+          <span class="trait">Curious</span>
+          <span class="trait">Outspoken</span>
+          <span class="trait">Analytical</span>
+        </div>
+      </div>
+      <div class="info">
+        <p><span>Name:</span> Daniel Musabbir</p>
+        <p><span>Education:</span> Class 11</p>
+        <p><span>Institution:</span> RAJCPSC</p>
+        <p><span>Location:</span> Rajshahi, Bangladesh</p>
+        <p><span>Identity:</span> Student & Young Leader</p>
+        <p><span>Interests:</span> Debate, STEM, Economics</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="education">
+  <div class="container">
+    <p class="label">02 / Education</p>
+    <h2 class="heading">My academic journey.</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Higher Secondary Education</h3>
+        <p>Class 11 · Rajshahi Cantonment Public School and College</p>
+        <p>Currently pursuing higher secondary education. Expected HSC examination: 2028.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Secondary Education</h3>
+        <p>Rajshahi Cantonment Public School and College</p>
+        <p>Completed secondary education and the SSC journey.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Early Academic Journey</h3>
+        <p>RAJCPSC · Nursery onwards</p>
+        <p>A journey of learning, exploration, friendships, and personal development.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="leadership">
+  <div class="container">
+    <p class="label">03 / Leadership & Organisations</p>
+    <h2 class="heading">Learning to lead. Building together.</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Rajshahi Cantonment Public Debaters' (RCPD)</h3>
+        <p>RCPD is an important part of my journey. Through this organisation, I have explored leadership, public speaking, teamwork, institutional development, and community building.</p>
+        <p>My experience includes organisational responsibilities, event planning, member engagement, and developing a debating culture.</p>
+        <span class="tag">RCPD</span>
+        <span class="tag">Leadership</span>
+        <span class="tag">Organisation</span>
+      </div>
+      <div class="card">
+        <h3>Leadership Philosophy</h3>
+        <p>I believe leadership is not simply about holding a position. It is about taking responsibility, creating opportunities, listening to people, and helping a community move forward.</p>
+        <span class="tag">Responsibility</span>
+        <span class="tag">Teamwork</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="debate">
+  <div class="container">
+    <p class="label">04 / Debate & Public Speaking</p>
+    <h2 class="heading">The power of ideas.</h2>
+    <p class="muted" style="max-width:750px;margin-bottom:35px">
+      Debating has significantly shaped the way I think, communicate, analyse problems, and understand perspectives different from my own. It has taught me that the strength of an argument lies not merely in speaking, but in thinking.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>British Parliamentary Debate</h3>
+        <p>Exploring argumentation, strategic thinking, comparative analysis, rebuttal, and weighing.</p>
+      </div>
+      <div class="card">
+        <h3>World Schools Debate</h3>
+        <p>Developing research skills, public speaking, teamwork, and an understanding of global issues.</p>
+      </div>
+      <div class="card">
+        <h3>Critical Thinking</h3>
+        <p>Analysing complex issues, questioning assumptions, and evaluating competing perspectives.</p>
+      </div>
+      <div class="card">
+        <h3>Communication</h3>
+        <p>Expressing ideas clearly, constructing arguments, and engaging in meaningful conversations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="achievements">
+  <div class="container">
+    <p class="label">05 / Achievements</p>
+    <h2 class="heading">Milestones along the way.</h2>
+    <div class="card">
+      <h3>More to come.</h3>
+      <p>This section will document my academic achievements, debating recognitions, leadership experiences, competitions, and personal milestones. I believe the journey matters as much as the destination.</p>
+      <span class="tag">Continuous Growth</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="interests">
+  <div class="container">
+    <p class="label">06 / Interests & Exploration</p>
+    <h2 class="heading">Curiosity has no boundaries.</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Science & Technology</h3>
+        <p>Exploring scientific principles, technological developments, and innovation.</p>
+      </div>
+      <div class="card">
+        <h3>Mathematics & Physics</h3>
+        <p>Understanding the logic, patterns, and principles that explain the world around us.</p>
+      </div>
+      <div class="card">
+        <h3>Economics & Entrepreneurship</h3>
+        <p>Understanding markets, business models, economic systems, and opportunities.</p>
+      </div>
+      <div class="card">
+        <h3>Society & Leadership</h3>
+        <p>Exploring institutions, public policy, social development, and leadership.</p>
+      </div>
+      <div class="card">
+        <h3>Creative Expression</h3>
+        <p>Exploring ideas through communication, literature, and creative thinking.</p>
+      </div>
+      <div class="card">
+        <h3>Sports & Culture</h3>
+        <p>Following football, exploring different cultures, and appreciating creativity.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="vision">
+  <div class="container">
+    <p class="label">07 / Vision & Ambition</p>
+    <h2 class="heading">Thinking beyond today.</h2>
+    <div class="vision">
+      <p class="label">My Long-Term Vision</p>
+      <blockquote>
+        "To create a unique ecosystem through which I can contribute positively to society, encourage innovation, develop opportunities, and build something meaningful."
+      </blockquote>
+      <p class="muted" style="margin-top:25px">
+        I aspire to bring together ideas, people, knowledge, and opportunities to create meaningful and sustainable impact.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="container">
+    <p class="label">08 / Projects & Initiatives</p>
+    <h2 class="heading">Ideas into action.</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Future Projects</h3>
+        <p>A space to showcase my upcoming academic, technical, entrepreneurial, and creative projects.</p>
+        <span class="tag">Coming Soon</span>
+      </div>
+      <div class="card">
+        <h3>Ideas & Experiments</h3>
+        <p>Documenting the process of exploring new ideas, experimenting, learning, and building.</p>
+        <span class="tag">Exploration</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container contact">
+    <p class="label">09 / Contact</p>
+    <h2 class="heading">Let's connect.</h2>
+    <p>Interested in exchanging ideas, discussing opportunities, or collaborating on something meaningful? I'd be glad to connect.</p>
+    <div class="buttons">
+      <a href="mailto:YOUR_EMAIL@example.com" class="btn primary">Email Me ↗</a>
+      <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/YOUR_USERNAME/" target="_blank" rel="noopener noreferrer" class="btn secondary">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Daniel Musabbir.
+  <br>Built with curiosity, creativity, and purpose.
+</footer>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+  const isDark = document.body.classList.contains("dark");
+  document.getElementById("themeBtn").textContent =
+    isDark ? "☀ Light" : "☾ Theme";
+  localStorage.setItem("portfolioTheme", isDark ? "dark" : "light");
+}
+
+if (localStorage.getItem("portfolioTheme") === "dark") {
+  document.body.classList.add("dark");
+  document.getElementById("themeBtn").textContent = "☀ Light";
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
